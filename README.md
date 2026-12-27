@@ -11,9 +11,9 @@ I'm learning offensive security by building and breaking things on purpose. My m
 
 ### Featured project
 
-**CyberLabs** — a growing collection of deliberately vulnerable training labs that run locally and safely.
+**[CyberLabs](https://github.com/a24mr/cyberlabs)** — a growing collection of deliberately vulnerable training labs that run locally and safely.
 
-- **ClinicLine** — a beginner web security lab built around broken access control (OWASP A01), with a realistic patient-portal scenario, per-install flags, graded hints, and an automated test suite.
+- **[ClinicLine](https://github.com/a24mr/cyberlabs/tree/main/labs/clinicline)** — a beginner web security lab built around broken access control (OWASP A01), with a realistic patient-portal scenario, per-install flags, graded hints, and an automated test suite.
 
 ### Working with
 
